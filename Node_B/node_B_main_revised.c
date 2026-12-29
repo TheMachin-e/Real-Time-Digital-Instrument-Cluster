@@ -20,7 +20,7 @@ int main(){
 	uart0_init(9600);
 
 	uart0_tx_string("in nodeB\r\n");
-	IODIR0|=led | h_led | i_led  |c_led ;
+	IODIR0|=led | h_led | i_led  |c_led;
 	IOSET0=led | h_led | i_led  |c_led;
 
 	while(1){
@@ -102,5 +102,5 @@ int main(){
 		  	uart0_tx_string("\r\n\n");
 			}
 	
-}
+	}
 }
